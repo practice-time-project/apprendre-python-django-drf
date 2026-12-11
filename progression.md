@@ -1,10 +1,13 @@
 # Bilan de progression
 
 **Phase actuelle :** Phase 1 : fondamentaux de Python
-**Leçon en cours :** Leçon 1 : qu'est-ce que programmer ? (`lecons/lecon01-programmer.md`)
+**Leçon en cours :** Leçon 1 terminée et validée. En attente du feu vert pour la leçon 2.
 
 ## Notions maîtrisées
-- (aucune pour l'instant)
+- `print()` : afficher du texte (leçon 1).
+- Ordre d'exécution de haut en bas.
+- Chaînes de caractères entre guillemets doubles, avec une apostrophe à l'intérieur.
+- Lire un message d'erreur simple (`SyntaxError`, ligne, flèche `^`).
 
 ## Notions fragiles
 - (aucune pour l'instant)
@@ -13,7 +16,22 @@
 - (aucune pour l'instant)
 
 ## Exercices terminés
-- (aucun pour l'instant)
+- Leçon 1 (11/12/2026) : `exercices/lecon01.py` correct, affichage exact.
+  Défi « erreur volontaire » fait : `SyntaxError: '(' was never closed` lu et bien compris.
+
+## Vérification de compréhension
+- Leçon 1 : questions du cours répondues correctement (11/12/2026).
+- A. Explication (apostrophe dans des guillemets doubles) : ✅ très bonne, l'élève a même
+  expliqué ce qui se passerait avec des guillemets simples.
+- B. Prédiction `print("3 + 2")` : ❌ au 1er essai (« 32 »), puis ✅ après un indice :
+  « 3 + 2 s'affiche sans calcul, car c'est du texte entre guillemets ».
+- C. Modification à chaud : ✅ faite tout de suite (commit `988afeb`).
+  Le « ! » oublié au départ a été ajouté.
+- **Leçon 1 VALIDÉE le 11/12/2026.**
+- Signaux d'alerte : aucun. Commits progressifs, le message de commit est devenu plus parlant.
+
+## Notions fragiles (détail)
+- Texte entre guillemets ≠ calcul : compris après un indice. À revérifier quand on verra les nombres.
 
 ## Prochaine étape
-- Faire l'exercice de la leçon 1 dans `exercices/lecon01.py`, puis dire « j'ai fini » pour la correction.
+- Leçon 2, quand l'élève donne son feu vert (voir `plan.md`).

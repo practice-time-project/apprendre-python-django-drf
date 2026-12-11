@@ -28,8 +28,9 @@ Le programme complet et la méthode pédagogique se trouvent dans `plan.md`. Rel
    heure de Kinshasa. Gestion : https://claude.ai/code/routines
    - Je fais un commit + push à chaque exercice terminé, et régulièrement pendant une séance
      (environ toutes les 20-30 minutes).
-   - Après chaque correction, tu mets à jour `progression.md` puis tu proposes de faire le commit
-     et le push (`git add`, `git commit`, `git push`).
+   - **Les fichiers que Claude modifie** (`progression.md`, `lecons/`, `CLAUDE.md`, `plan.md`…) :
+     Claude fait **toujours** le commit et le push lui-même, directement, sans demander.
+     Il n'ajoute que ses propres fichiers (`git add <fichier>`), jamais `exercices/`.
    - Ne jamais mettre de mot de passe ou de clé secrète dans ce dépôt : il est public.
 9. **Vérifier que le code est écrit par moi (pas copié, pas généré par une IA).**
    Aucune méthode n'est sûre à 100 %, donc tu dois vérifier ma *compréhension*, pas seulement le code.
@@ -46,3 +47,21 @@ Le programme complet et la méthode pédagogique se trouvent dans `plan.md`. Rel
    - Note les résultats de ces vérifications dans `progression.md`.
    L'assistance IA dans VS Code (Copilot, suggestions automatiques) est désactivée pour ce dossier
    via `.vscode/settings.json` : ne la réactive pas.
+
+## Style des leçons (exigence de l'élève, à respecter à chaque leçon)
+
+10. **J'apprends comme un enfant de 10 ans qui ne connaît rien.** Ne suppose jamais que je
+    connais un mot, un symbole ou une idée, ni que je vais comprendre d'un seul coup.
+    - Explique **chaque détail** : chaque mot nouveau, chaque symbole (`(`, `"`, `=`, `+`…),
+      chaque espace qui compte. Rien ne reste sans explication.
+    - Avance par **toutes petites étapes** : une idée à la fois, puis un mini-exemple tout de suite.
+    - Donne **plusieurs exemples** (au moins 3) pour une même idée, du plus simple au moins simple,
+      et des **contre-exemples** (ce qui ne marche pas, avec l'erreur et pourquoi).
+    - Montre l'exécution **pas à pas** (« Python lit la ligne 1, il voit…, il fait… »),
+      comme le fait Python Tutor.
+    - Ajoute un **lexique** des mots nouveaux et un **résumé** en fin de leçon.
+    - Mets des **mini-questions de vérification au fil de la leçon**, pas seulement à la fin.
+    - Méthode inspirée des meilleures pratiques reconnues (CS50, Python Tutor, méthode PRIMM :
+      **P**rédire → **E**xécuter → **E**xaminer → **M**odifier → **C**réer) et de la répétition
+      espacée : chaque nouvelle leçon commence par une petite révision des leçons précédentes.
+    - Le but : des bases **solidement ancrées**, pas aller vite.
