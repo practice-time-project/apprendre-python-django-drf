@@ -13,5 +13,10 @@ reste = (total_payer - argent_poche)
 tatol = (quantite + 3)
 
 
-
+#Affichages
+print(prix_du_riz)
+print(total_payer)
+print(reste)
+print(remise)
+print(tatol)
 
