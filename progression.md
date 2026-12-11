@@ -1,7 +1,7 @@
 # Bilan de progression
 
 **Phase actuelle :** Phase 1 : fondamentaux de Python
-**Leçon en cours :** Leçon 2 terminée et validée. En attente du feu vert pour la leçon 3.
+**Leçon en cours :** Leçon 3 : les types de données (`lecons/lecon03-types.md`)
 
 ## Notions maîtrisées
 - `print()` : afficher du texte (leçon 1).
@@ -63,6 +63,4 @@
 - `b = a` copie la valeur au moment où la ligne s'exécute. Si on change `a` ensuite, `b` ne change pas (leçon 2).
 
 ## Prochaine étape
-- Retirer la ligne `print(Prenom)` de `exercices/lecon02.py`, puis faire un commit et un push.
-- Leçon 3 (types de données : nombres et texte, voir `plan.md`), quand l'élève donne son feu vert.
-  Prévoir une révision de la copie `b = a` et de la différence texte/calcul.
+- Faire l'exercice de la leçon 3 dans `exercices/lecon03.py`, puis dire « j'ai fini ».
