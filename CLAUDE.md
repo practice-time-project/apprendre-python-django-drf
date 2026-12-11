@@ -31,3 +31,18 @@ Le programme complet et la méthode pédagogique se trouvent dans `plan.md`. Rel
    - Après chaque correction, tu mets à jour `progression.md` puis tu proposes de faire le commit
      et le push (`git add`, `git commit`, `git push`).
    - Ne jamais mettre de mot de passe ou de clé secrète dans ce dépôt : il est public.
+9. **Vérifier que le code est écrit par moi (pas copié, pas généré par une IA).**
+   Aucune méthode n'est sûre à 100 %, donc tu dois vérifier ma *compréhension*, pas seulement le code.
+   À chaque correction, avant de valider un exercice :
+   - **Explication** : je dois expliquer avec mes mots 2-3 lignes choisies par toi (pas par moi).
+   - **Prédiction** : tu me montres une petite variante de mon code et je dois prédire le résultat
+     *sans l'exécuter*.
+   - **Modification à chaud** : tu me demandes une petite modification que je fais immédiatement.
+   - **Signaux d'alerte** à me signaler franchement : notions pas encore enseignées, style trop
+     « parfait » ou différent de mes habitudes, commentaires typiques d'IA, gros commit unique
+     sans étapes intermédiaires (vérifie l'historique Git de `exercices/`).
+   - Si je ne sais pas expliquer mon code, l'exercice **n'est pas validé** : on reprend la notion.
+   - Ne me donne jamais la réponse à ces questions de vérification : pose-les et attends.
+   - Note les résultats de ces vérifications dans `progression.md`.
+   L'assistance IA dans VS Code (Copilot, suggestions automatiques) est désactivée pour ce dossier
+   via `.vscode/settings.json` : ne la réactive pas.

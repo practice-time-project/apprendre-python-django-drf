@@ -1,0 +1,13 @@
+{
+    // Mode apprentissage : aucune suggestion automatique, j'écris tout moi-même.
+    "github.copilot.enable": { "*": false },
+    "github.copilot.editor.enableAutoCompletions": false,
+    "chat.disableAIFeatures": true,
+    "editor.inlineSuggest.enabled": false,
+    "editor.quickSuggestions": { "other": false, "comments": false, "strings": false },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.wordBasedSuggestions": "off",
+    "editor.parameterHints.enabled": false,
+    "editor.acceptSuggestionOnEnter": "off",
+    "python.analysis.autoImportCompletions": false
+}
