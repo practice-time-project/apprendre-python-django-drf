@@ -1,13 +1,18 @@
 # Bilan de progression
 
 **Phase actuelle :** Phase 1 : fondamentaux de Python
-**Leçon en cours :** Leçon 2 : les variables (`lecons/lecon02-variables.md`)
+**Leçon en cours :** Leçon 2 terminée et validée. En attente du feu vert pour la leçon 3.
 
 ## Notions maîtrisées
 - `print()` : afficher du texte (leçon 1).
 - Ordre d'exécution de haut en bas.
 - Chaînes de caractères entre guillemets doubles, avec une apostrophe à l'intérieur.
 - Lire un message d'erreur simple (`SyntaxError`, ligne, flèche `^`).
+- Variables : créer, afficher, réaffecter, copier (`b = a`) (leçon 2).
+- `print(nom)` (contenu de la boîte) ou `print("nom")` (le mot lui-même).
+- `NameError` : boîte pas encore créée, faute de frappe, majuscule, guillemets oubliés.
+- Python lit de haut en bas : les lignes avant une erreur s'affichent, puis le programme s'arrête.
+- Règles de nommage et snake_case.
 
 ## Notions fragiles
 - (aucune pour l'instant)
@@ -46,8 +51,9 @@
   3e prédiction (a/b/c, chat/chien) ✅ **validée** : raisonnement pas à pas dans son propre style,
   copie bien comprise. Dit encore « trois variables » à juste titre cette fois (a, b, c).
   C. Modification à chaud ✅ (`pays` affiché entre ville et langage, fichier remis en ordre).
-  Partie 3 : cause de `Prenom` ✅ (sensible à la casse). Reste : n° de ligne, lignes affichées
-  avant l'erreur, et expliquer le `#`.
+  Partie 3 : cause de `Prenom` ✅ (sensible à la casse). N° de ligne ✅, lignes affichées
+  avant l'erreur ✅, `#` = commentaire ✅ (cherché sur internet, de façon honnête).
+- **Leçon 2 VALIDÉE le 11/12/2026.**
   Signal : utilise les commentaires `#` (pas encore enseignés, sans doute vus avant ou ailleurs).
   Partie 3 : ligne fautive supprimée, questions de l'étape 6 sans réponse. C : pas encore fait.
   Signaux d'alerte : aucun (code simple, dans le style de l'élève, commit `3b3d54d`).
@@ -57,4 +63,6 @@
 - `b = a` copie la valeur au moment où la ligne s'exécute. Si on change `a` ensuite, `b` ne change pas (leçon 2).
 
 ## Prochaine étape
-- Finir la partie 3 de la leçon 2 et répondre aux questions de vérification.
+- Retirer la ligne `print(Prenom)` de `exercices/lecon02.py`, puis faire un commit et un push.
+- Leçon 3 (types de données : nombres et texte, voir `plan.md`), quand l'élève donne son feu vert.
+  Prévoir une révision de la copie `b = a` et de la différence texte/calcul.
