@@ -1,7 +1,7 @@
 # Bilan de progression
 
 **Phase actuelle :** Phase 1 : fondamentaux de Python
-**Leçon en cours :** Leçon 1 terminée et validée. En attente du feu vert pour la leçon 2.
+**Leçon en cours :** Leçon 2 : les variables (`lecons/lecon02-variables.md`)
 
 ## Notions maîtrisées
 - `print()` : afficher du texte (leçon 1).
@@ -34,4 +34,4 @@
 - Texte entre guillemets ≠ calcul : compris après un indice. À revérifier quand on verra les nombres.
 
 ## Prochaine étape
-- Leçon 2, quand l'élève donne son feu vert (voir `plan.md`).
+- Faire l'exercice de la leçon 2 dans `exercices/lecon02.py`, puis dire « j'ai fini ».
