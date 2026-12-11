@@ -65,3 +65,15 @@ Le programme complet et la méthode pédagogique se trouvent dans `plan.md`. Rel
       **P**rédire → **E**xécuter → **E**xaminer → **M**odifier → **C**réer) et de la répétition
       espacée : chaque nouvelle leçon commence par une petite révision des leçons précédentes.
     - Le but : des bases **solidement ancrées**, pas aller vite.
+
+## Message de commit pour l'élève
+
+11. **À la fin de chaque réponse où mon fichier `exercices/` a changé** (correction, étape terminée,
+    modification à chaud…), donne-moi toujours un **message de commit prêt à copier**, avec les
+    commandes complètes :
+    ```
+    git add exercices/leconXX.py
+    git commit -m "Leçon XX : <ce qui a été fait, en mots simples>"
+    git push
+    ```
+    Le message décrit précisément le travail fait (pas juste « leconXX.py »).
