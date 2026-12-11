@@ -19,6 +19,10 @@
 - Leçon 1 (11/12/2026) : `exercices/lecon01.py` correct, affichage exact.
   Défi « erreur volontaire » fait : `SyntaxError: '(' was never closed` lu et bien compris.
 
+- Leçon 2 (11/12/2026) : `exercices/lecon02.py` parties 1 et 2 correctes (noms bien choisis,
+  snake_case `plat_prefere`, réaffectation réussie). Partie 3 commencée : `NameError` provoquée
+  avec `Prenom`, mais la cause précise (majuscule) n'est pas encore expliquée, et la faute n'est pas corrigée.
+
 ## Vérification de compréhension
 - Leçon 1 : questions du cours répondues correctement (11/12/2026).
 - A. Explication (apostrophe dans des guillemets doubles) : ✅ très bonne, l'élève a même
@@ -30,8 +34,11 @@
 - **Leçon 1 VALIDÉE le 11/12/2026.**
 - Signaux d'alerte : aucun. Commits progressifs, le message de commit est devenu plus parlant.
 
+- Leçon 2 : mini-question 1 ✅. Questions de vérification et A/B/C posées, en attente.
+  Signaux d'alerte : aucun (code simple, dans le style de l'élève, commit `3b3d54d`).
+
 ## Notions fragiles (détail)
 - Texte entre guillemets ≠ calcul : compris après un indice. À revérifier quand on verra les nombres.
 
 ## Prochaine étape
-- Faire l'exercice de la leçon 2 dans `exercices/lecon02.py`, puis dire « j'ai fini ».
+- Finir la partie 3 de la leçon 2 et répondre aux questions de vérification.
