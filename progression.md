@@ -39,7 +39,11 @@
   A. Explication lignes 11 et 6 ✅.
   B. Prédiction ❌ : pense que `autre = plat_prefere` relie les deux boîtes (a répondu « Riz »
   au lieu de « Fufu ») et compte 3 variables au lieu de 2. Notion fragile : la copie au moment
-  de l'affectation. Indice donné (tableau de la mémoire ligne par ligne). À refaire.
+  de l'affectation. Indice donné (tableau de la mémoire ligne par ligne).
+  2e réponse juste (« autre conserve Fufu »), mais **pas validée** : le programme de prédiction
+  a été copié dans `exercices/lecon02.py` (donc probablement exécuté), et la réponse a un style
+  très différent des habitudes de l'élève. Le tableau demandé n'a pas été rempli. Nouvelle prédiction posée.
+  Signal : utilise les commentaires `#` (pas encore enseignés, sans doute vus avant ou ailleurs).
   Partie 3 : ligne fautive supprimée, questions de l'étape 6 sans réponse. C : pas encore fait.
   Signaux d'alerte : aucun (code simple, dans le style de l'élève, commit `3b3d54d`).
 
