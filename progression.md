@@ -35,12 +35,17 @@
 - Signaux d'alerte : aucun. Commits progressifs, le message de commit est devenu plus parlant.
 
 - Leçon 2 : mini-question 1 ✅. Questions du cours : 2, 3 et 4 ✅ (2 bonnes causes de NameError,
-  dont les guillemets oubliés). Question 1 : `=` = affectation ✅, mais la différence avec le « égal »
-  des maths n'est pas encore expliquée. Partie 3, A, B et C : en attente.
+  dont les guillemets oubliés). Question 1 ✅ après un indice (« age contient 10, pas égal à 10 »).
+  A. Explication lignes 11 et 6 ✅.
+  B. Prédiction ❌ : pense que `autre = plat_prefere` relie les deux boîtes (a répondu « Riz »
+  au lieu de « Fufu ») et compte 3 variables au lieu de 2. Notion fragile : la copie au moment
+  de l'affectation. Indice donné (tableau de la mémoire ligne par ligne). À refaire.
+  Partie 3 : ligne fautive supprimée, questions de l'étape 6 sans réponse. C : pas encore fait.
   Signaux d'alerte : aucun (code simple, dans le style de l'élève, commit `3b3d54d`).
 
 ## Notions fragiles (détail)
 - Texte entre guillemets ≠ calcul : compris après un indice. À revérifier quand on verra les nombres.
+- `b = a` copie la valeur au moment où la ligne s'exécute. Si on change `a` ensuite, `b` ne change pas (leçon 2).
 
 ## Prochaine étape
 - Finir la partie 3 de la leçon 2 et répondre aux questions de vérification.
