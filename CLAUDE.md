@@ -22,6 +22,10 @@ Le programme complet et la méthode pédagogique se trouvent dans `plan.md`. Rel
 7. Toutes les explications sont en français.
 8. **Commits = preuve de travail.** Des rappels automatiques par email lisent l'historique Git
    sur GitHub pour savoir si j'ai travaillé et estimer mon temps de code.
+   Seuls les commits qui modifient `exercices/` comptent comme mon travail : Claude ne doit
+   jamais modifier ce dossier (sinon les rappels seraient faussés).
+   Rappels : 7h (programme du jour), 9h/10h/11h (relances si aucun commit), 21h (bilan),
+   heure de Kinshasa. Gestion : https://claude.ai/code/routines
    - Je fais un commit + push à chaque exercice terminé, et régulièrement pendant une séance
      (environ toutes les 20-30 minutes).
    - Après chaque correction, tu mets à jour `progression.md` puis tu proposes de faire le commit
