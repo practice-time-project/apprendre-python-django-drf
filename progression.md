@@ -34,7 +34,9 @@
 - **Leçon 1 VALIDÉE le 11/12/2026.**
 - Signaux d'alerte : aucun. Commits progressifs, le message de commit est devenu plus parlant.
 
-- Leçon 2 : mini-question 1 ✅. Questions de vérification et A/B/C posées, en attente.
+- Leçon 2 : mini-question 1 ✅. Questions du cours : 2, 3 et 4 ✅ (2 bonnes causes de NameError,
+  dont les guillemets oubliés). Question 1 : `=` = affectation ✅, mais la différence avec le « égal »
+  des maths n'est pas encore expliquée. Partie 3, A, B et C : en attente.
   Signaux d'alerte : aucun (code simple, dans le style de l'élève, commit `3b3d54d`).
 
 ## Notions fragiles (détail)
