@@ -43,6 +43,11 @@
   2e réponse juste (« autre conserve Fufu »), mais **pas validée** : le programme de prédiction
   a été copié dans `exercices/lecon02.py` (donc probablement exécuté), et la réponse a un style
   très différent des habitudes de l'élève. Le tableau demandé n'a pas été rempli. Nouvelle prédiction posée.
+  3e prédiction (a/b/c, chat/chien) ✅ **validée** : raisonnement pas à pas dans son propre style,
+  copie bien comprise. Dit encore « trois variables » à juste titre cette fois (a, b, c).
+  C. Modification à chaud ✅ (`pays` affiché entre ville et langage, fichier remis en ordre).
+  Partie 3 : cause de `Prenom` ✅ (sensible à la casse). Reste : n° de ligne, lignes affichées
+  avant l'erreur, et expliquer le `#`.
   Signal : utilise les commentaires `#` (pas encore enseignés, sans doute vus avant ou ailleurs).
   Partie 3 : ligne fautive supprimée, questions de l'étape 6 sans réponse. C : pas encore fait.
   Signaux d'alerte : aucun (code simple, dans le style de l'élève, commit `3b3d54d`).
