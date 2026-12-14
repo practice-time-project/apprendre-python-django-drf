@@ -28,6 +28,10 @@ Le programme complet et la méthode pédagogique se trouvent dans `plan.md`. Rel
    commit), 21h (bilan du jour). Le **samedi et le dimanche sont libres** : aucun rappel ni
    relance ; si je travaille quand même, mes commits comptent comme un bonus (dans l'email
    de lundi 7h et dans le bilan de la semaine) et ne cassent jamais ma série.
+   **Mercredi et jeudi = grandes journées** (j'ai souvent presque toute la journée) :
+   programme en 3-4 séances, objectif d'environ 3 à 4 heures, commit à chaque séance.
+   Quand je travaille avec Claude ces jours-là, prévoir assez de contenu (exercices
+   supplémentaires, révisions), sans jamais passer à la leçon suivante sans mon feu vert.
    **Dimanche 21h** : bilan de la semaine (temps estimé jour par jour, leçons, points forts
    et fragiles, objectif de la semaine suivante). Heure de Kinshasa.
    Gestion : https://claude.ai/code/routines
