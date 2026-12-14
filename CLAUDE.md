@@ -24,8 +24,13 @@ Le programme complet et la méthode pédagogique se trouvent dans `plan.md`. Rel
    sur GitHub pour savoir si j'ai travaillé et estimer mon temps de code.
    Seuls les commits qui modifient `exercices/` comptent comme mon travail : Claude ne doit
    jamais modifier ce dossier (sinon les rappels seraient faussés).
-   Rappels : 7h (programme du jour), 9h/10h/11h (relances si aucun commit), 21h (bilan),
-   heure de Kinshasa. Gestion : https://claude.ai/code/routines
+   Rappels du **lundi au vendredi** : 7h (programme du jour), 9h/10h/11h (relances si aucun
+   commit), 21h (bilan du jour). Le **samedi et le dimanche sont libres** : aucun rappel ni
+   relance ; si je travaille quand même, mes commits comptent comme un bonus (dans l'email
+   de lundi 7h et dans le bilan de la semaine) et ne cassent jamais ma série.
+   **Dimanche 21h** : bilan de la semaine (temps estimé jour par jour, leçons, points forts
+   et fragiles, objectif de la semaine suivante). Heure de Kinshasa.
+   Gestion : https://claude.ai/code/routines
    - Je fais un commit + push à chaque exercice terminé, et régulièrement pendant une séance
      (environ toutes les 20-30 minutes).
    - **Les fichiers que Claude modifie** (`progression.md`, `lecons/`, `CLAUDE.md`, `plan.md`…) :
