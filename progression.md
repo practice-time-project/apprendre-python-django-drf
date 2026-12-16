@@ -1,7 +1,7 @@
 # Bilan de progression
 
 **Phase actuelle :** Phase 1 : fondamentaux de Python
-**Leçon en cours :** aucune. Leçon 3 (`lecons/lecon03-types.md`) validée, leçon 4 en attente du feu vert de l'élève.
+**Leçon en cours :** Leçon 4 : les chaînes de caractères (`lecons/lecon04-chaines.md`)
 
 ## Notions maîtrisées
 - `print()` : afficher du texte (leçon 1).
@@ -86,4 +86,4 @@
 - `b = a` copie la valeur au moment où la ligne s'exécute. Si on change `a` ensuite, `b` ne change pas (leçon 2).
 
 ## Prochaine étape
-- Attendre le feu vert de l'élève pour la leçon 4. Commencer par réviser : même boîte des deux côtés du `=`, sens de la soustraction.
+- Lire la leçon 4, faire l'exercice dans `exercices/lecon04.py`, puis dire « j'ai fini » avec les réponses aux 4 questions.
