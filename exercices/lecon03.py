@@ -20,9 +20,6 @@ print(total_a_payer) # affiche 12500
 print(argent_restant) # affiche 7500
 print(total_remise) # affiche 6250.0
 
-# Ici nous allons avoir 5750.0 la divion / donne toujours un nombre a virgule (float)
-print(total_remise)
-
 # Affichage des types
 print(type(prix_total_riz))
 print(type(total_remise))
