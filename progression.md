@@ -66,7 +66,9 @@
 
 - Leçon 3 : questions du cours 1, 2 et 3 ✅. Question 4 : calcul juste (4000, ancienne valeur écrasée),
   mais dit que les deux `argent` ne sont « pas une même variable » ❌ : à reprendre.
-  A (explication) et B (prédiction) posées le 16/12/2026, en attente. C (ajouter des savons) posée aussi.
+  A (explication) et B (prédiction) posées le 16/12/2026, toujours sans réponse après 2 relances.
+  C. Modification à chaud (2 savons) ✅ : 12500, 7500 et 6250.0, calculs et noms corrects (commit `bf25d84`).
+  Petit nettoyage demandé : commentaire périmé (5750.0), remise affichée deux fois, prix du riz plus affiché.
   Signaux d'alerte : aucun (commits progressifs, réponses dans son propre style).
 
 ## Notions fragiles (détail)
@@ -76,4 +78,4 @@
 - `b = a` copie la valeur au moment où la ligne s'exécute. Si on change `a` ensuite, `b` ne change pas (leçon 2).
 
 ## Prochaine étape
-- Leçon 3 : répondre aux questions A et B, et faire la modification à chaud C.
+- Leçon 3 : répondre aux questions A et B (obligatoire pour valider), et nettoyer les affichages.
