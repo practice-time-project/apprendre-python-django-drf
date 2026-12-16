@@ -30,8 +30,9 @@
 
 - Leçon 3 (16/12/2026), **en cours de correction, pas encore validée** : `exercices/lecon03.py`.
   Partie 1 ✅ (7500 et 11500). Partie 3 : `TypeError` provoquée, comprise et corrigée seul ✅.
-  À reprendre : `argent_poche` vaut 2000 au lieu de 20000, soustraction du reste à l'envers,
-  `type()` sur trois variables absent, prédiction en commentaire avant la remise absente.
+  Au 1er essai : `argent_poche` à 2000 au lieu de 20000, soustraction du reste à l'envers,
+  `type()` et prédiction absents. Au 2e essai, les 3 points sont corrigés grâce aux indices ✅ :
+  le code est entièrement correct. Il reste les vérifications A, B et C.
 
 ## Vérification de compréhension
 - Leçon 1 : questions du cours répondues correctement (11/12/2026).
@@ -65,7 +66,7 @@
 
 - Leçon 3 : questions du cours 1, 2 et 3 ✅. Question 4 : calcul juste (4000, ancienne valeur écrasée),
   mais dit que les deux `argent` ne sont « pas une même variable » ❌ : à reprendre.
-  A (explication) et B (prédiction) posées le 16/12/2026, en attente. C : à faire ensuite.
+  A (explication) et B (prédiction) posées le 16/12/2026, en attente. C (ajouter des savons) posée aussi.
   Signaux d'alerte : aucun (commits progressifs, réponses dans son propre style).
 
 ## Notions fragiles (détail)
@@ -75,4 +76,4 @@
 - `b = a` copie la valeur au moment où la ligne s'exécute. Si on change `a` ensuite, `b` ne change pas (leçon 2).
 
 ## Prochaine étape
-- Corriger les 3 points de la leçon 3, puis répondre aux questions A et B, puis modification à chaud.
+- Leçon 3 : répondre aux questions A et B, et faire la modification à chaud C.
