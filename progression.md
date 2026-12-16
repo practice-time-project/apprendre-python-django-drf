@@ -1,7 +1,7 @@
 # Bilan de progression
 
 **Phase actuelle :** Phase 1 : fondamentaux de Python
-**Leçon en cours :** Leçon 3 : les types de données (`lecons/lecon03-types.md`)
+**Leçon en cours :** aucune. Leçon 3 (`lecons/lecon03-types.md`) validée, leçon 4 en attente du feu vert de l'élève.
 
 ## Notions maîtrisées
 - `print()` : afficher du texte (leçon 1).
@@ -13,6 +13,9 @@
 - `NameError` : boîte pas encore créée, faute de frappe, majuscule, guillemets oubliés.
 - Python lit de haut en bas : les lignes avant une erreur s'affichent, puis le programme s'arrête.
 - Règles de nommage et snake_case.
+- Types `int`, `float`, `str` et `type()` (leçon 3).
+- Opérateurs `+ - * /` ; `/` donne toujours un `float` ; `+` additionne ou colle selon le type.
+- `TypeError` : texte et nombre mélangés avec `+`.
 
 ## Notions fragiles
 - (aucune pour l'instant)
@@ -28,11 +31,12 @@
   snake_case `plat_prefere`, réaffectation réussie). Partie 3 commencée : `NameError` provoquée
   avec `Prenom`, mais la cause précise (majuscule) n'est pas encore expliquée, et la faute n'est pas corrigée.
 
-- Leçon 3 (16/12/2026), **en cours de correction, pas encore validée** : `exercices/lecon03.py`.
+- Leçon 3 (16/12/2026), **validée** : `exercices/lecon03.py`.
   Partie 1 ✅ (7500 et 11500). Partie 3 : `TypeError` provoquée, comprise et corrigée seul ✅.
   Au 1er essai : `argent_poche` à 2000 au lieu de 20000, soustraction du reste à l'envers,
   `type()` et prédiction absents. Au 2e essai, les 3 points sont corrigés grâce aux indices ✅ :
-  le code est entièrement correct. Il reste les vérifications A, B et C.
+  le code est entièrement correct.
+  Oubli restant (mineur) : le prix du riz n'est plus affiché.
 
 ## Vérification de compréhension
 - Leçon 1 : questions du cours répondues correctement (11/12/2026).
@@ -65,17 +69,21 @@
   Signaux d'alerte : aucun (code simple, dans le style de l'élève, commit `3b3d54d`).
 
 - Leçon 3 : questions du cours 1, 2 et 3 ✅. Question 4 : calcul juste (4000, ancienne valeur écrasée),
-  mais dit que les deux `argent` ne sont « pas une même variable » ❌ : à reprendre.
-  A (explication) et B (prédiction) posées le 16/12/2026, toujours sans réponse après 2 relances.
+  mais dit que les deux `argent` ne sont « pas une même variable » ❌, idée réexpliquée.
+  A. Explication ✅ (lit les valeurs, calcule, range le résultat).
+  B. Prédiction ✅ du premier coup : 6, 20, 3.0, avec « double ne change pas » et `/` donne un float.
   C. Modification à chaud (2 savons) ✅ : 12500, 7500 et 6250.0, calculs et noms corrects (commit `bf25d84`).
-  Petit nettoyage demandé : commentaire périmé (5750.0), remise affichée deux fois, prix du riz plus affiché.
+  Petit nettoyage demandé : commentaire périmé (5750.0), remise affichée deux fois (faits ✅),
+  prix du riz à réafficher (pas encore fait).
+- **Leçon 3 VALIDÉE le 16/12/2026.**
   Signaux d'alerte : aucun (commits progressifs, réponses dans son propre style).
 
 ## Notions fragiles (détail)
 - `argent = argent - 1000` : c'est la même boîte à gauche et à droite du `=` (leçon 3).
+  Bien appliqué dans la prédiction `stock = stock - 4`. À revoir en révision de la leçon 4.
 - Sens d'une soustraction, et vérifier qu'un résultat a du sens dans la vraie vie (leçon 3).
 - Texte entre guillemets ≠ calcul : compris après un indice. À revérifier quand on verra les nombres.
 - `b = a` copie la valeur au moment où la ligne s'exécute. Si on change `a` ensuite, `b` ne change pas (leçon 2).
 
 ## Prochaine étape
-- Leçon 3 : répondre aux questions A et B (obligatoire pour valider), et nettoyer les affichages.
+- Attendre le feu vert de l'élève pour la leçon 4. Commencer par réviser : même boîte des deux côtés du `=`, sens de la soustraction.
