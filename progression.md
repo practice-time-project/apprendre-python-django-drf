@@ -28,6 +28,11 @@
   snake_case `plat_prefere`, réaffectation réussie). Partie 3 commencée : `NameError` provoquée
   avec `Prenom`, mais la cause précise (majuscule) n'est pas encore expliquée, et la faute n'est pas corrigée.
 
+- Leçon 3 (16/12/2026), **en cours de correction, pas encore validée** : `exercices/lecon03.py`.
+  Partie 1 ✅ (7500 et 11500). Partie 3 : `TypeError` provoquée, comprise et corrigée seul ✅.
+  À reprendre : `argent_poche` vaut 2000 au lieu de 20000, soustraction du reste à l'envers,
+  `type()` sur trois variables absent, prédiction en commentaire avant la remise absente.
+
 ## Vérification de compréhension
 - Leçon 1 : questions du cours répondues correctement (11/12/2026).
 - A. Explication (apostrophe dans des guillemets doubles) : ✅ très bonne, l'élève a même
@@ -58,9 +63,16 @@
   Partie 3 : ligne fautive supprimée, questions de l'étape 6 sans réponse. C : pas encore fait.
   Signaux d'alerte : aucun (code simple, dans le style de l'élève, commit `3b3d54d`).
 
+- Leçon 3 : questions du cours 1, 2 et 3 ✅. Question 4 : calcul juste (4000, ancienne valeur écrasée),
+  mais dit que les deux `argent` ne sont « pas une même variable » ❌ : à reprendre.
+  A (explication) et B (prédiction) posées le 16/12/2026, en attente. C : à faire ensuite.
+  Signaux d'alerte : aucun (commits progressifs, réponses dans son propre style).
+
 ## Notions fragiles (détail)
+- `argent = argent - 1000` : c'est la même boîte à gauche et à droite du `=` (leçon 3).
+- Sens d'une soustraction, et vérifier qu'un résultat a du sens dans la vraie vie (leçon 3).
 - Texte entre guillemets ≠ calcul : compris après un indice. À revérifier quand on verra les nombres.
 - `b = a` copie la valeur au moment où la ligne s'exécute. Si on change `a` ensuite, `b` ne change pas (leçon 2).
 
 ## Prochaine étape
-- Faire l'exercice de la leçon 3 dans `exercices/lecon03.py`, puis dire « j'ai fini ».
+- Corriger les 3 points de la leçon 3, puis répondre aux questions A et B, puis modification à chaud.
